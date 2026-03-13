@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\bin\Debug\net10.0-windows\Sistema Solar.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\bin\Debug\net10.0-windows\Sistema Solar.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\bin\Debug\net10.0-windows\Sistema Solar.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\bin\Debug\net10.0-windows\Sistema Solar.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\bin\Debug\net10.0-windows\Sistema Solar.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\refint\Sistema Solar.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\Sistema Solar.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema Solar\obj\Debug\net10.0-windows\ref\Sistema Solar.dll
